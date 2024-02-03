@@ -1,3 +1,7 @@
 # WEEK #1
 
-hola
+Samuel Velez: This week he created the entity relationship diagram about the main entities of the web site in addition he was in charge of translate the requirements in Spanish to English; The next week he going to do the second point (reference) of the deliverable 1 and he will created the message function for the project; In this moment he comment that there wont any problems for the week.
+
+Santiago Sanchez: This week he started with the sketches of the filter and the user page using HTML, CSS and Django, he wrote the final version of the requirements (the formal version) and start to created a basic data base for testing; The next week he will start to programing and implement the tags and do the third point (specific requirements) of the deliverable 1; In this moment he comment that there wont any problems for the week.
+
+Lorena Goez: This week she did a sketch of the whole site web for design purposes and she wrote the first concept of the requirements; The next week she will start to take care of the design in the user page and the filter in addition she is in charge of front-end issues, she also is in charge of do the first point (introduction) of the deliverable 1; In this moment she comment that there wont any problems for the week.
