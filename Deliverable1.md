@@ -1,3 +1,62 @@
+# 1. Introduction
+
+## 1.1 Purpose
+
+The application aims to streamline the connection among musicians throughout Colombia, regardless of their level of experience, who are seeking to participate in musical projects. It provides an efficient solution for swiftly identifying suitable collaborators for these projects, leveraging advanced search and recommendation tools.
+
+## 1.2 Scope
+
+BANDMATE is designed for musicians of all genres and levels seeking to participate in musical projects, whether in bands, duets, or other collaborations. Its primary goal is to provide an inclusive platform that fosters diversity and quality in musical collaboration while ensuring an efficient and effective search for collaborators for musical projects.
+
+
+## 1.3 Product overview
+
+## 1.3.1 Product perspective
+
+## 1.3.2 Product functions
+
+The software under development is named "BANDMATE" and stands out for its key features:
+
+1. Registration and Login:
+   - Allows users aged 14 and above to register and log in easily and securely.
+
+2. Profile Creation and Management:
+   - Facilitates users in creating and managing comprehensive profiles, where they can add details about their musical experience, the instruments they play, their location, link their social networks, and enhance their profiles with images or videos.
+
+3. Group Creation and Management:
+   - Enables the formation and administration of groups within the application, dedicated to musical projects.
+
+4. Musical Offer Creation and Management:
+   - Provides the capability to create and manage musical offers, allowing users to initiate the search for their future collaborators.
+
+5. Advanced Search:
+   - Offers an advanced search for profiles or projects based on specific criteria, making it easy to identify like-minded collaborators.
+
+6. Messaging Features:
+   - Includes messaging functions for effective and seamless communication among users.
+
+## 1.3.3 User characteristics
+The application will provide the opportunity for individuals to register without restrictions regarding their educational background, welcoming both those with formal musical education and those without it. Additionally, it will be open to individuals with varying levels of musical experience, whether they have participated in previous projects or are in the early stages of forming their own musical project.
+
+The registration process will be available exclusively for individuals aged 14 and above, and it will be accessible to both men and women residing in Colombia. It is important to emphasize that the application will be specifically designed for Colombian musicians, and registrations from musicians residing outside the country will not be accepted.
+
+## 1.3.4 Limitations
+The application may encounter restrictions arising from legal considerations related to copyright, which could limit the reproduction and sharing of certain musical content.
+
+## 1.4 Definitions
+
+
+# 2. References
+
+A) As we plan to grant our service through a website, the costs we will endure will mostly come from hosting fees, or in the case we decide to host the website directly, they will come from computer maintenance, upkeep and energy bills. The exact price we will be hard to determine as most hosting services will charge us higher fees the more data we require them to store. In the case we decide to host it in our own computers we may require to buy more storage space from them, meaning we will also have to pay if we require more memory, but this won't be rising monthly costs, instead we will only have to pay whenever we need to expand memory space.
+
+B) This is an university project.
+
+C) Many musicians struggle finding bands, and many bands struggle finding members, as the only method they have to find each other is word of mouth, specially outside of professional environments.
+
+D) All of the information will be stored in our servers (or the ones we are renting). We will have a simple password and username (with limited attempts to entry a password in the same username) method for our account security. As the information handled in the site isn't necessarily sensitive, we believe that we don't require high security measures.
+
+
 # 3. Specific requirements
 
 ## 3.1 External interfaces
