@@ -16,7 +16,7 @@
 
 - Before completing registration, the system must allow users to choose tags representing both their roles and skills.
 
-- The system should provide the users with the ability to upload a profile picture for their main web page.
+- The system shall provide the users with the ability to send messages to each other only if both parties agree to start a chat through a verification process.
 
 - The system shall provide users with the ability to write and edit a brief description of themselves and their career to be published on their main web page.
 
