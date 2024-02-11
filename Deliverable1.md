@@ -61,7 +61,9 @@ D) All of the information will be stored in our servers (or the ones we are rent
 
 ## 3.1 External interfaces
 
+By the moment the one inputs that we planed is a map library whose name is folium an app that makes easy to visualize data that's been manipulated in Python on an interactive leaflet map. We are going to use it for visualize Colombia and show the user the meeting point of the bands, probably we present it in a little box in the bottom part of the page.
 
+In this moment we don't have any plans to implement new inputs or outputs, but we upload this page if something happend,
 
 ## 3.2 Functions:
 
@@ -149,12 +151,7 @@ D) All of the information will be stored in our servers (or the ones we are rent
 -	The system should establish a daily backup routine and define steps for data recovery in case of a system failures.
 
 
-
-
-
 ## 3.6 Design constraints:
-
-
 
 -	The system’s pages should be responsive and adaptable to different screen sizes and resolutions.
 -	The software shall adhere to copyright laws and licensing agreements for the distribution and use of musical content.
