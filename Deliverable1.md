@@ -46,10 +46,10 @@ The application may encounter restrictions arising from legal considerations rel
 
 ## 1.4 Definitions
 
-**SRS:** Software Requirements Specification
-**BANDMATE:** The name of the software application
-**Legal Considerations:** Refers to potential restrictions on the application related to copyright laws
-**Messaging Features: **Functionalities in BANDMATE that enable users to communicate seamlessly within the application
+* **SRS:** Software Requirements Specification
+* **BANDMATE:** The name of the software application
+* **Legal Considerations:** Refers to potential restrictions on the application related to copyright laws
+* **Messaging Features: **Functionalities in BANDMATE that enable users to communicate seamlessly within the application
 
 
 # 2. References
