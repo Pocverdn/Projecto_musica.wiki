@@ -79,7 +79,7 @@ In this moment we don't have any plans to implement new inputs or outputs, but w
 
 - The system shall provide musicians with the ability to apply to offers created by bands.
 
-- The system should provide both bands and musicians with the ability to search for users or music projects by name using a search bar.
+- The system should provide musicians with the ability to search for users or music projects by name using a search bar.
 
 - The system shall provide users the ability to log in with their username and password.
 
