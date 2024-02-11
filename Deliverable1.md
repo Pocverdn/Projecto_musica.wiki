@@ -12,6 +12,7 @@ BANDMATE is designed for musicians of all genres and levels seeking to participa
 ## 1.3 Product overview
 
 ## 1.3.1 Product perspective
+Bandmate operates as an independent platform designed exclusively for Colombian musicians, providing a comprehensive ecosystem for musical collaboration. As a standalone system, Bandmate facilitates the creation of individual and group profiles, musical project management, and advanced search functionalities. While it is not an element of a larger system, its functionalities align with the overarching goal of connecting musicians and fostering musical collaborations.
 
 ## 1.3.2 Product functions
 
