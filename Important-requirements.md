@@ -20,22 +20,22 @@
 
 * The system shall provide users with the ability to write a brief description of themselves and their career to be published on their main web page.
 
-* The system should provide the users with the ability to accept or reject other musician's request to join their project, if they are the project leader.
+* The system should provide the users with the ability to accept or reject other musician's request to join their project, if and only if they are the project leader.
 
-* The system shall provide the users with the ability to send messages to each other only if both parties agree to start a chat through a verification process.
+* The system shall provide the users with the ability to send messages to each other if and only if both parties agree to start a chat through a verification process.
 
-* The system should provide the users the ability to create and edit offers to join a project according to the project needs, if they have the "Project Leader" tag.
+* The system should provide the users the ability to create offers to join a project according to the project needs, if and only if they have the "Project Leader" tag.
 
-* The system shall provide the users with the ability to delete previously created offers, if they have the "Project Leader" tag.
+* The system shall provide the users with the ability to delete previously created offers, if and only if they have the "Project Leader" tag.
 
 * The system should automatically close offers that have been taken or that have reached their deadline.
 
-* The system shall provide the users with the ability to create to their main webpage.
+* The system shall provide the users with the ability to create their main webpage.
 
 * The system should provide the users with the ability to upload videos to their main webpage.
 
 * The system could be able to recommend an user profiles, projects, or events that have similar tags to theirs.
 
-* The system shall provide the users with the ability to create groups in the website, representing their musical projects.
+* The system shall provide the users with the ability to create groups in the website.
 
 * The system shall provide the users the ability to manage the groups they moderate or own, as well as manage the ranks of different members.
