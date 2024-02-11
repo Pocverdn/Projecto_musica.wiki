@@ -20,6 +20,6 @@
 
 - The system shall provide users with the ability to write and edit a brief description of themselves and their career to be published on their main web page.
 
-- The system should provide the users with the ability to accept or reject other musician's request to join their project, if they are the project leader.
+- The system could be able to recommend an user profiles, projects, or events that have similar tags to theirs.
 
 - The system shall provide the users with the ability to create groups in the website, representing their musical projects.
