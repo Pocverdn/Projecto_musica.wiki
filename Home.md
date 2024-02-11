@@ -1,1 +1,1 @@
-![Tabla](https://github.com/Pocverdn/Projecto_musica/assets/111385452/cb592f23-5eae-4be4-8d50-75ba736bc888)
+[![tablero-de-vision.png](https://i.postimg.cc/9X92McT9/tablero-de-vision.png)](https://postimg.cc/PNd9VsSf)
