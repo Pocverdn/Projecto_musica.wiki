@@ -9,8 +9,8 @@ Lorena Goez: This week she did a sketch of the whole web site for design purpose
 
 # WEEK #2
 
-Samuel Velez: This week he did the second point of the deliver one, translated from English to Spanish the final version of the requirements and created the mock up; The next week he is going to implement the software with the next version of data base; This week he had a misunderstanding when he tried to translated. (he translated a older version of requirements)
+Samuel Velez: This week he did the second point of the deliver one, translated from English to Spanish the final version of the requirements and created the mock up; The next week he is going to implement the software with the next version of data base and record his part of the video; This week he had a misunderstanding when he tried to translated. (he translated a older version of requirements)
 
-Santiago Sanchez: This week he did the third point of the deliver one, implement the main page of the project and implement the user page v1; The next week he are going to fix and adapt the filter´s code for just filter user and delete the band accounts; he had some problems with the images in Django.
+Santiago Sanchez: This week he did the third point of the deliver one, implement the main page of the project and implement the user page v1; The next week he are going to fix and adapt the filter´s code for just filter user and delete the band accounts, write the script to the video and record and edit when the audios are ready; he had some problems with the images in Django.
 
-Lorena Goez: This week she did the first point of deliver one and start to study react to implement in the project; The next week she are going to implement the main page with react; she had a problem with the pc and it didn´t recognize the node.js.
+Lorena Goez: This week she did the first point of deliver one and start to study react to implement in the project; The next week she are going to implement the main page with react and record her part of the video; she had a problem with the pc and it didn´t recognize the node.js.
