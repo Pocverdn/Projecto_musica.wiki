@@ -9,8 +9,8 @@ Lorena Goez: This week she did a sketch of the whole web site for design purpose
 
 # WEEK #2
 
-Samuel Velez: This week he did the second point of the deliver one, translated from English to Spanish the final version of the requirements and created the mock up; The next week he is going to implement the software with the next version of data base and record his part of the video; This week he had a misunderstanding when he tried to translated. (he translated a older version of requirements)
+Samuel Velez: This week he did the second point of the first deliverable, translated from Spanish to English the final version of the requirements and created the mock up. Next week he is going to adapt the code to the current database. This week he made a mistake when he mistakenly translated an older version of the requirements.
 
-Santiago Sanchez: This week he did the third point of the deliver one, implement the main page of the project and implement the user page v1; The next week he are going to fix and adapt the filter´s code for just filter user and delete the band accounts, write the script to the video and record and edit when the audios are ready; he had some problems with the images in Django.
+Santiago Sanchez: This week he did the third point of the first deliverable, implemented the main page of the project and implemented the first version of the user page. Next week he is going to fix the filter´s code so it just filters for users and not the now deleted band accounts. He had some issues implementing images in Django.
 
-Lorena Goez: This week she did the first point of deliver one and start to study react to implement in the project; The next week she are going to implement the main page with react and record her part of the video; she had a problem with the pc and it didn´t recognize the node.js.
+Lorena Goez: This week she did the first point of the first deliverable, and started to study react (a librery) with plans of using it in the project. Next week she is going to implement the main page using react. She had a problem with her pc, where it didn´t recognize node.js.
