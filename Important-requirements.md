@@ -1,3 +1,5 @@
+# Important requirements
+
 - The filter must provide music projects with the ability to search all the musicians based on characteristics provided previously.
 
 - The system must provide music projects with the capability to post offers with different requirements, allowing different musicians to view them if and only if they meet the specific criteria in the offer.
@@ -20,20 +22,4 @@
 
 - The system should provide the users with the ability to accept or reject other musician's request to join their project, if they are the project leader.
 
-- The system shall provide the users with the ability to send messages to each other only if both parties agree to start a chat through a verification process.
-
-- The system should provide the users the ability to create and edit offers to join a project according to the project needs, if they have the "Project Leader" tag.
-
-- The system shall provide the users with the ability to delete previously created offers, if they have the "Project Leader" tag.
-
-- The system should automatically close offers that have been taken or that have reached their deadline.
-
-- The system shall provide the users with the ability to create a to their main webpage.
-
-- The system should provide the users with the ability to upload videos to their main webpage.
-
-- The system could be able to recommend an user profiles, projects, or events that have similar tags to theirs.
-
 - The system shall provide the users with the ability to create groups in the website, representing their musical projects.
-
-- The system shall provide the users the ability to manage the groups they moderate or own, as well as manage the ranks of different members.
