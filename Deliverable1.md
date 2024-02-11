@@ -95,7 +95,7 @@ D) All of the information will be stored in our servers (or the ones we are rent
 
 - The system should automatically close offers that have been taken or that have reached their deadline.
 
-- The system shall provide the users with the ability to create a to their main webpage.
+- The system shall provide the users with the ability to create to their main webpage.
 
 - The system should provide the users with the ability to upload videos to their main webpage.
 
