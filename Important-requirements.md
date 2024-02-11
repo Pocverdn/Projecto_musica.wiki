@@ -24,11 +24,13 @@
 
 * The system shall provide the users with the ability to send messages to each other only if both parties agree to start a chat through a verification process.
 
+* The system should provide the users the ability to create and edit offers to join a project according to the project needs, if they have the "Project Leader" tag.
+
 * The system shall provide the users with the ability to delete previously created offers, if they have the "Project Leader" tag.
 
-* The filter shall analyze and show each compatible musical projects or musicians according to their criteria of search.
+* The system should automatically close offers that have been taken or that have reached their deadline.
 
-* The system should be able to recommend from the pool of offers the offers related to the abilities of the users; for example, if the user plays guitar, then they will receive offers where they can play it, this via recommending algorithm.
+* The system shall provide the users with the ability to create to their main webpage.
 
 * The system should provide the users with the ability to upload videos to their main webpage.
 
@@ -36,6 +38,4 @@
 
 * The system shall provide the users with the ability to create groups in the website, representing their musical projects.
 
-* The system should support 4 types of information: images, videos, text, and gifs.
-
-* The system shall send a notification by email to the project’s leader immediately a musician applies for the offers.
+* The system shall provide the users the ability to manage the groups they moderate or own, as well as manage the ranks of different members.
