@@ -75,7 +75,7 @@ The filter shall provide users with the ability to search all the musicians base
 
 The filter shall provide users with the ability to search all the musical projects based on genre, location, quantity of integrates and years experience.
 
-The system shall provide music projects with the capability to post offers searching by instruments, gender, genre, years experience and location.
+The system shall provide projects leader or moderators with the ability to post offers searching by instruments, gender, genre, years experience and location.
 
 The system shall provide musicians with the ability to apply to offers created by bands.
 
@@ -91,13 +91,13 @@ The system should provide the users with the ability to upload a profile picture
 
 The system shall provide users with the ability to write a brief description of themselves and their career to be published on their main web page.
 
-The system should provide the users with the ability to accept or reject other musician's request to join their project, if and only if they are the project leader.
+The system should provide the users with the ability to accept or reject other musician's request to join their project, if and only if they are the project leader or moderator.
 
 The system shall provide the users with the ability to send messages to each other if and only if both parties agree to start a chat through a verification process.
 
-The system should provide the users the ability to create offers to join a project according to the project needs, if and only if they have the "Project Leader" tag.
+The system should provide the users the ability to create offers to join a project according to the project needs, if and only if they have the "Project Leader" or "Moderator" tag.
 
-The system shall provide the users with the ability to delete previously created offers, if and only if they have the "Project Leader" tag.
+The system shall provide the users with the ability to delete previously created offers, if and only if they have the "Project Leader" or "Moderator" tag.
 
 The system should automatically close offers that have been taken or that have reached their deadline.
 
@@ -116,9 +116,9 @@ The system shall provide the users the ability to manage the groups they moderat
 
 -	The filter shall analyze and show each compatible musical projects or musicians according to their criteria of search.
 
--	The system should be able to recommend from the pool of offers the offers related to the abilities of the users; for example, if the user plays guitar, then they will receive offers where they can play it, this via recommending algorithm.
+-	The system should be able to recommend from the pool of offers the offers related to the abilities of the users; for example, if the user plays guitar, then they will receive offers where they can play it, this via recommending algorithms.
 
--	The system should be able to recommend from the pool of musical projects, the projects with similar tags that the users; for example, if they like to play rock, then in the recommends will appear rock projects, this via recommending algorithm.
+-	The system should be able to recommend from the pool of musical projects, the projects with similar tags that the users; for example, if they like to play rock, then in the recommends will appear rock projects, this via recommending algorithms.
 
 -	The system should be able to recommend, from the pool of musicians, the musicians with similar tags that the project’s current offer.
 
@@ -133,24 +133,26 @@ The system shall provide the users the ability to manage the groups they moderat
 -	The system should support 4 types of information: images, videos, text, and gifs.
 
 
--	The system shall send a notification by email to the project’s leader immediately a musician applies for the offers. 
+-	The system shall send a notification by email to the project’s leader and moderator immediately a musician applies for the offers. 
 
 -	The system shall send a notification sound immediately somebody send a message.
 
 
--	The system should provide the users with the capacity to keep a chat in real time with a short responsive time between each message.
+-	The system should provide the users with the ability to keep a chat in real time with a short responsive time between each message.
 
 
 ## 3.5 Logical database requirements:
 
 
--	The filter should be able to search projects and users with: number of events (int), location (string), music genre (string), number of musicians present in the musical projects (int, bands), instruments (string, musicians) and number of bands that a player was previously in.
+-	The filter should be able to search users with: name(String), instruments(String), gender(String), genre(String), years experience(int) and location(String).
+
+-	The filter should be able to search projects with: genre(String), location(String), quantity of integrates(int) and years experience(int).
 
 -	The system should be able to related each user page to its user and, at same time, to their images, videos, and descriptions.
 
 -	The system shall keep the offer’s information 2 weeks before it expired. 
 
--	The system shall define an entity “musician” with attributes such an id, name, password, music genre, gender, location, number of events participated, number of bands participated, instruments and tags.
+-	The system shall define an entity “musician” with attributes such an id, name, email, password, music genre, gender, location, years experience, instruments.
 
 -	The system should establish a daily backup routine and define steps for data recovery in case of a system failures.
 
