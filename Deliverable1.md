@@ -65,17 +65,17 @@ D) All of the information will be stored in our servers (or the ones we are rent
 
 ## 3.1 External interfaces
 
-By the moment the only inputs that we plan to add are a library which is called folium. A librery that makes it easy to visualize data that's been manipulated in Python, on an interactive map which looks similar to google maps. We are going to use it to show the user the location of other users in Colombia, we will probably present it in a little box on the bottom part of the page.
+By the moment the only inputs that we plan to add are a library which is called folium. A library that makes it easy to visualize data that's been manipulated in Python, on an interactive map which looks similar to google maps. We are going to use it to show the user the location of other users in Colombia, we will probably present it in a little box on the bottom part of the page.
 
 In this moment we don't have any plans to implement new inputs or outputs, but we will upload them to this page if something comes up.
 
 ## 3.2 Functions:
 
-The filter shall provide users with the ability to search all the musicians based on instruments, gender, genre, quantity of events that they had been and quantity of bands that they had been.
+The filter shall provide users with the ability to search all the musicians based on instruments, gender, genre, years experience and location.
 
-The system shall provide music projects with the capability to post offers with different requirements.
+The filter shall provide users with the ability to search all the musical projects based on genre, location, quantity of integrates and quantity of events that the band had been.
 
-The filter shall provide users with the ability to search all the music projects based on instruments, gender, genre, quantity of events that they had been and quantity of integrates that they have.
+The system shall provide music projects with the capability to post offers searching by instruments, gender, genre, years experience and location.
 
 The system shall provide musicians with the ability to apply to offers created by bands.
 
