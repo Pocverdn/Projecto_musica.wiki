@@ -73,7 +73,7 @@ In this moment we don't have any plans to implement new inputs or outputs, but w
 
 The filter shall provide users with the ability to search all the musicians based on instruments, gender, genre, years experience and location.
 
-The filter shall provide users with the ability to search all the musical projects based on genre, location, quantity of integrates and quantity of events that the band had been.
+The filter shall provide users with the ability to search all the musical projects based on genre, location, quantity of integrates and years experience.
 
 The system shall provide music projects with the capability to post offers searching by instruments, gender, genre, years experience and location.
 
