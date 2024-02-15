@@ -65,7 +65,7 @@ D) All of the information will be stored in our servers (or the ones we are rent
 
 ## 3.1 External interfaces
 
-By the moment the only inputs that we plan to add are a library which is called folium. A library that makes it easy to visualize data that's been manipulated in Python, on an interactive map which looks similar to google maps. We are going to use it to show the user the location of other users in Colombia, we will probably present it in a little box on the bottom part of the page.
+By the moment the two inputs that we plan to add are a library which is called folium and the rent servers that the university will provide. The library makes it easy to visualize data that's been manipulated in Python, on an interactive map which looks similar to google maps. We are going to use it to show the user the location of other users in Colombia, we will probably present it in a little box on the bottom part of the page.
 
 In this moment we don't have any plans to implement new inputs or outputs, but we will upload them to this page if something comes up.
 
