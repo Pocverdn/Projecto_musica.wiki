@@ -18,7 +18,7 @@ Lorena Goez: This week she did the first point of the first deliverable, and sta
 
 # WEEK #3
 
-Samuel Velez: This week he did the second point of the first deliverable, translated from Spanish to English the final version of the requirements and created the mock up. Next week he is going to adapt the code to the current database. This week he made a mistake when he mistakenly translated an older version of the requirements.
+Samuel Velez: This week he did two correction to the domain model through this week, correction to the second point of the delivery number one and correction to the requirements in entire point 3, he adapt the database to the actual needs, he didn't find any problem this week.
 
 Santiago Sanchez: This week he Restructured the project adding a especial file to filter where store the views and HTML of filter and main where store the models of accounts, he added the information of the musicians and bands who appears after searching in the filter, the next week he will work in redirect the user to the user page of the musicians and bands who appears after searching in the filter and in a searching bar to search by name; He had no problems this week.
 
