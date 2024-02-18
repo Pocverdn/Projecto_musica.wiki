@@ -154,6 +154,8 @@ The system shall provide the users the ability to manage the groups they moderat
 
 -	The system shall define an entity “musician” with attributes such an id, name, email, password, music genre, gender, location, years experience, instruments.
 
+-	The system shall define an entity “Musical Project”  with attributes such an id, name, music genre, location, years experience.
+
 -	The system should establish a daily backup routine and define steps for data recovery in case of a system failures.
 
 
