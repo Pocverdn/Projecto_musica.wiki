@@ -1,26 +1,34 @@
 # WEEK #1
 
-Samuel Velez: This week he created the entity relationship diagram about the main entities of the web site in addition he was in charge of translate the requirements from Spanish to English; The next week he's going to do the second point (reference) of the first deliverable, and he will create the message function for the project; At this moment he says that there won't any problems for the week.
+Samuel Velez: This week he created the entity relationship diagram about the main entities of the website in addition he was in charge of translate the requirements from Spanish to English; The next week he's going to do the second point (reference) of the first deliverable, and he will create the message function for the project; At this moment he says that there won't any problems for the week.
 
 
 Santiago Sanchez: This week he started with the sketches of the filter using HTML, CSS and Django, he wrote the final version of the requirements (the formal version) and started to create a basic database for testing; The next week he will start programming and implementing the user page for musicians and musical projects; he is going to do the third point (specific requirements) of the first deliverable; At this moment he says that there won't any problems for the week.
 
-Lorena Goez: This week she did a sketch of the whole web site for design purposes, and she wrote the first concept of the requirements; Next week she will start taking care of the design in the user page and the filter additionally she is in charge of front-end issues, she also is in charge of doing the first point (introduction) of the first deliverable; At this moment she says that there won't any problems for the week.
+Lorena Goez: This week she did a sketch of the whole website for design purposes, and she wrote the first concept of the requirements; Next week she will start taking care of the design in the user page and the filter additionally she is in charge of front-end issues, she also is in charge of doing the first point (introduction) of the first deliverable; At this moment she says that there won't any problems for the week.
 
 
 # WEEK #2
 
-Samuel Velez: This week he did the second point of the first deliverable, translated from Spanish to English the final version of the requirements and created the mock up. Next week he is going to adapt the code to the current database. This week he made a mistake when he mistakenly translated an older version of the requirements.
+Samuel Velez: This week he did the second point of the first deliverable, translated from Spanish to English the final version of the requirements and created the mock-up. Next week he is going to adapt the code to the current database. This week he made a mistake when he mistakenly translated an older version of the requirements.
 
-Santiago Sanchez: This week he did the third point of the first deliverable, implemented the main page of the project and implemented the first version of the user page. Next week he is going to fix the filter´s and restructured the files projects. He had some issues implementing images in Django.
+Santiago Sanchez: This week he did the third point of the first deliverable, implemented the main page of the project and implemented the first version of the user page. Next week he is going to fix the filter's and restructured the files projects. He had some issues implementing images in Django.
 
-Lorena Goez: This week she did the first point of the first deliverable, and started to study react (a library) with plans of using it in the project. Next week she is going to implement the main page using react. She had a problem with her pc, where it didn´t recognize node.js.
+Lorena Goez: This week she did the first point of the first deliverable, and started to study react (a library) with plans of using it in the project. Next week, she is going to implement the main page using react. She had a problem with her pc, where it didn't recognize node.js.
 
 
 # WEEK #3
 
 Samuel Velez: This week he corrected the domain model (twice), corrected the second point of the first deliverable and corrected the requirements in point 3, he adapted the database to our current requirements. He will help Santiago with the website's redirects. He didn't find any problem this week.
 
-Santiago Sanchez: This week he Restructured the project filter file,mianly he resturctured the view, HTML and model files. He made the profile picture and description of musicians and projects appear when searching them with the filter. He added a search bar that searches for musicians and musical project by name. The next week he will work in making the redirect to the pages of the musicians and bands. He had no problems this week.
+Santiago Sanchez: This week he restructured the project filter file, mainly he restructured the view, HTML and model files. He made the profile picture and description of musicians and projects appear when searching them with the filter. He added a search bar that searches for musicians and musical project by name. The next week he will work in making the redirect to the pages of the musicians and bands. He had no problems this week.
 
-Lorena Goez: This week she did a board with the backlog and the requirements. The first version of the front of the main page and filter using CSS and react. The next week she will make the front of the other pages. She had problems creating the board, but Santiago helped her fix the problem. The issue was caused due to the git hub configuration resetting.
+Lorena Goez: This week she did a board with the backlog and the requirements. The first version of the front of the main page and filter using CSS and react. The next week, she will make the front of the other pages. She had problems creating the board, but Santiago helped her fix the problem. The issue was caused due to the GitHub configuration resetting.
+
+# WEEK #4
+
+LORENA: This week she started programming the login page; she did the elevator pitch with Santiago's help and presented the delivery one in the class. The next week, she will continue with the login. She didn't find any problems this week.
+
+SANTIAGO: This week, he analyzed and studied the possibility of transferring the database to MongoDB to make it easier to keep data. He did the elevator pitch with Lorena and presented the delivery in the class. The next week, he will work on the login page with Lorena, do the first try to pass the database to MongoDB and do the orthography corrections to the website.
+
+SAMUEL: He was in charge of correcting, translating, and presenting the elevator pitch, correcting some aspects of the delivery, and presenting it in the class. The next week, he will apply big masking to the filter to allow you to select multiple characteristics (For example, multiple instruments, genres, etc.). He didn't find any problems this week.
