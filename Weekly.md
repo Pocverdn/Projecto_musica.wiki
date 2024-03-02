@@ -32,3 +32,12 @@ LORENA: This week she started programming the login page; she did the elevator p
 SANTIAGO: This week, he analyzed and studied the possibility of transferring the database to MongoDB to make it easier to keep data. He did the elevator pitch with Lorena and presented the delivery in the class. The next week, he will work on the login page with Lorena, do the first try to pass the database to MongoDB and do the orthography corrections to the website.
 
 SAMUEL: He was in charge of correcting, translating, and presenting the elevator pitch, correcting some aspects of the delivery, and presenting it in the class. The next week, he will apply big masking to the filter to allow you to select multiple characteristics (For example, multiple instruments, genres, etc.). He didn't find any problems this week.
+
+
+# WEEK #4
+
+LORENA: This week, she continued programming the login page. The next week, she will finish with the login. She didn't find any problems this week.
+
+SANTIAGO: This week he helped Lorena with the login page, worked with Samuel to apply big masking to the filter and did the orthography corrections to the website. The next week, he will continue worked with Samuel to apply big masking.
+
+SAMUEL: This week he worked with Santiago to apply big masking to the filter. The next week, he will continue the big masking in the filter, He found a problem in the filter's views but with Santiago they could solve the issue.
