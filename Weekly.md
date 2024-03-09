@@ -43,7 +43,7 @@ SANTIAGO: This week he helped Lorena with the login page, worked with Samuel to 
 SAMUEL: This week he worked with Santiago to apply big masking to the filter. The next week, he will continue the big masking in the filter, He found a problem in the filter's views but with Santiago they could solve the issue.
 
 
-# WEEK #6
+# WEEK #7
 
 LORENA: This week, she developed the diagrams for the delivery2 and the login page, but for prioritization matters, we decided that she will focus on requirement #11, and then the next week she will finish the diagrams and programming in the app for requirement #11. For the moment, she didn't find any problems.
 
