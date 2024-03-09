@@ -45,13 +45,6 @@ SAMUEL: This week he worked with Santiago to apply big masking to the filter. Th
 
 # WEEK #7
 
-LORENA: This week, she developed the diagrams for the second deribable and the login page, but for prioritization matters, we decided that she will focus on requirement #11, and then the next week she will finish the diagrams and programming in the app for requirement #11. For the moment, she didn't find any problems.
-
-SANTIAGO: This week he programmed the requirements #3 and obviously sent it to GitHub. He updated the backlog to keep constants about what requirements we are going to present this delivery and who is in charge. In addition, he develops the diagrams too. Next week, he will finish the diagram and keep developing requirement #3. For the moment, he didn't find any problems.
-
-SAMUEL: This week he worked on how to apply bit masking to the filter, but we decided that he would focus on requirement #4 for prioritizing matters. He expects to finish his requirement between this week and the next one, but in addition, he will help with the diagrams for the delivery.
-
-# WEEk 8
 
 Santiago: He worked and uploaded the third requierement. Updated the backlog. He work on the diagram of the second deliverable. This week, he will continue the diagrams of  the second deliverable and will polish the code of requirement 3.
 He hasn't found any issues.
