@@ -34,7 +34,7 @@ SANTIAGO: This week, he analyzed and studied the possibility of transferring the
 SAMUEL: He was in charge of correcting, translating, and presenting the elevator pitch, correcting some aspects of the delivery, and presenting it in the class. The next week, he will apply big masking to the filter to allow you to select multiple characteristics (For example, multiple instruments, genres, etc.). He didn't find any problems this week.
 
 
-# WEEK #5
+# WEEK #6
 
 LORENA: This week, she continued programming the login page. The next week, she will finish with the login. She didn't find any problems this week.
 
