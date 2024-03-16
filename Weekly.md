@@ -34,7 +34,7 @@ SANTIAGO: This week, he analyzed and studied the possibility of transferring the
 SAMUEL: He was in charge of correcting, translating, and presenting the elevator pitch, correcting some aspects of the delivery, and presenting it in the class. The next week, he will apply big masking to the filter to allow you to select multiple characteristics (For example, multiple instruments, genres, etc.). He didn't find any problems this week.
 
 
-# WEEK #6
+# WEEK #6 (01/03/2024)
 
 LORENA: This week, she continued programming the login page. The next week, she will finish with the login. She didn't find any problems this week.
 
@@ -43,7 +43,7 @@ SANTIAGO: This week he helped Lorena with the login page, worked with Samuel to 
 SAMUEL: This week he worked with Santiago to apply big masking to the filter. The next week, he will continue the big masking in the filter, He found a problem in the filter's views but with Santiago they could solve the issue.
 
 
-# WEEK #7
+# WEEK #7 (08/03/2025)
 
 
 Santiago: He worked and uploaded the third requierement. Updated the backlog. He work on the diagram of the second deliverable. This week, he will continue the diagrams of  the second deliverable and will polish the code of requirement 3.
