@@ -54,3 +54,14 @@ He hasn't found any issues.
 
 Lorena: She worked on the diagrams of the second deliverable. She worked on the login and on rerquirement 11. Next week, she will  finish the diagram and will finish the code of the requirement 11.
 She hasn't found issues. 
+
+# Week 8
+
+Santiago: He finished the diagrams and mock up. He edited the video, and worked on the 3rd requirement. He also integrated the other requirements done by Lorena and Samuel into the project. he made the pitch for next week's presentation. Next week he will work on the presentation of the second deliverable. He will also work on the srping's retrospective.
+He had compatability issues with the requierements made by the other members.
+
+Samuel: He helped finished the diagrams and helped make the video. He also worked on the 4th requirement and the weekly. Next week he will manage the requirements of the next srping and their backlog.
+He had time management issues.
+
+Lorena: She helped finished the diagrams and helped make the video. She also worked on the 11th requirement. She will do with next week's presentation with Santiago.
+Sha had no issues.
