@@ -61,4 +61,4 @@ Santiago: He finished the diagrams and mockup. He edited the video, and worked o
 
 Samuel: He helped finished the diagrams and helped make the video. He also worked on the fourth requirement and the weekly. Next week, he will manage the requirements of the next spring and their backlog. He had time-management issues.
 
-Lorena: She helped finished the diagrams and helped make the video. She also worked on the 11th requirement. She will do with next week's presentation with Santiago. Furthermore, she had no issues.
+Lorena: She helped finished the diagrams and helped make the video. She also worked on the 11th requirement. She will work on next week's presentation with Santiago. She had no issues.
