@@ -95,7 +95,7 @@ In this moment we don't have any plans to implement new inputs or outputs, but w
 
 * The system shall provide the users with the ability to send messages to each other if and only if both parties agree to start a chat through a verification process.
 
-* The system should provide the users the ability to create offers to join a project according to the project needs, if and only if they have the "Project Leader" or "Moderator" tag.
+* The system should provide the users the ability to create offers to join a project to a specific musician according to the project needs, if and only if they have the "Project Leader" or "Moderator" tag.
 
 * The system shall provide the users with the ability to delete previously created offers, if and only if they have the "Project Leader" or "Moderator" tag.
 
