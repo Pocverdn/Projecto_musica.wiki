@@ -62,3 +62,11 @@ Santiago: He finished the diagrams and mockup. He edited the video, and worked o
 Samuel: He helped finished the diagrams and helped make the video. He also worked on the fourth requirement and the weekly. Next week, he will manage the requirements of the next spring and their backlog. He had time-management issues.
 
 Lorena: She helped finished the diagrams and helped make the video. She also worked on the 11th requirement. She will work on next week's presentation with Santiago. She had no issues.
+
+# Week 9 (22/03/2024)
+
+Santiago: He polished multiple parts of the site, worked on finishing the mock-up, and fixed some issues with the third requirement.
+
+Samuel: He implemented some of the recommendations made after the presentation, such as changing how the year works on the filter.
+
+Lorena: She fixed some front-end issues. She finished the mock-up, and made the presentation. She also fixed issues with the third requirement.
