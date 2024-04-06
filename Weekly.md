@@ -70,3 +70,11 @@ Santiago: He polished multiple parts of the site, worked on finishing the mock-u
 Samuel: He implemented some of the recommendations made after the presentation, such as changing how the year works on the filter.
 
 Lorena: She fixed some front-end issues. She finished the mock-up, and made the presentation. She also fixed issues with the third requirement.
+
+# Week 10 (06/04/2024)
+
+Santiago: He polished multiple parts of the site, worked on finishing the mock-up, and fixed some issues with the third requirement.
+
+Samuel: He implemented some of the recommendations made after the presentation, such as changing how the year works on the filter.
+
+Lorena: She fixed some front-end issues. She finished the mock-up, and made the presentation. She also fixed issues with the third requirement.
