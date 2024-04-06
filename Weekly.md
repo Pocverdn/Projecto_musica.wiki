@@ -73,8 +73,8 @@ Lorena: She fixed some front-end issues. She finished the mock-up, and made the 
 
 # Week 10 (06/04/2024)
 
-Santiago: He polished multiple parts of the site, worked on finishing the mock-up, and fixed some issues with the third requirement.
+Santiago: He started with the Main page (Profile page) for the user; additionally, he will keep doing the RF and fix some logic errors in the code of filters at the moment. He hasn't found any problems.
 
-Samuel: He implemented some of the recommendations made after the presentation, such as changing how the year works on the filter.
+Samuel: He began to think about how to do his RF (Delete Offers), but there is no code at the moment. The next week, he will start with the coding, and he didn't find any problems.
 
-Lorena: She fixed some front-end issues. She finished the mock-up, and made the presentation. She also fixed issues with the third requirement.
+Lorena: She has to wait for Santiago to start her RF, but at the moment she started the basic idea on another page. Next week, she will take a look at the complete project, looking for bugs and orthographical errors. She didn't find any problems.
