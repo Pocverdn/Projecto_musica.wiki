@@ -13,6 +13,14 @@ Orange: A color that is useful to bring variety and don't suture the yellow; its
 
 # fount (letters)
 
-For our projects we decided to use the family of the typography Figtree with come parties like bold, semibold and regular. This due the feeling of simplicity and seriousness that provide.
+For our projects we decided to use the family of the typography Figtree with come parties like bold, semibold and regular. This due to the feeling of simplicity and seriousness that provide.
 
-![BANDMATE UI KIT](https://github.com/Pocverdn/Projecto_musica/assets/111385452/5431d917-5d7e-4b14-98e9-fef01e157495)
+![image](https://github.com/Pocverdn/Projecto_musica/assets/111385452/b93d0f46-2172-4474-8bec-5cf0c3e1bcc9)
+
+# Slogan: 
+
+We have two slogans, a short one for the logo and other larger that is official and will place in the home page of the project.
+
+This first one is **"Musica a un click"** and was chosen thanks to the simplicity and is a short enough to place it in the logo.
+
+The second one is **created your band, create your music, create your path.** We named the triple C.
