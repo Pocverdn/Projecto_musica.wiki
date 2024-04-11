@@ -24,3 +24,11 @@ We have two slogans, a short one for the logo and other larger that is official 
 This first one is **"Musica a un click"** and was chosen thanks to the simplicity and is a short enough to place it in the logo.
 
 The second one is **Crea tu banda, crea tu musica, crea tu camino.** We named the triple C.
+
+
+# Logo:
+
+https://github.com/Pocverdn/Projecto_musica/assets/111385452/e2629cd4-07a8-4103-a6cc-0ea311e1f19a
+
+
+ 
