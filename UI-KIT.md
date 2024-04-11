@@ -23,4 +23,4 @@ We have two slogans, a short one for the logo and other larger that is official 
 
 This first one is **"Musica a un click"** and was chosen thanks to the simplicity and is a short enough to place it in the logo.
 
-The second one is **created your band, create your music, create your path.** We named the triple C.
+The second one is **Crea tu banda, crea tu musica, crea tu camino.** We named the triple C.
