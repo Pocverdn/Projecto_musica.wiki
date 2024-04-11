@@ -31,4 +31,10 @@ The second one is **Crea tu banda, crea tu musica, crea tu camino.** We named th
 https://github.com/Pocverdn/Projecto_musica/assets/111385452/e2629cd4-07a8-4103-a6cc-0ea311e1f19a
 
 
+# UI
+![BANDMATE UI KIT (1)](https://github.com/Pocverdn/Projecto_musica/assets/111385452/f509d1c3-d6e0-4c3f-bd76-ac7a15451071)
+
+
+
+
  
