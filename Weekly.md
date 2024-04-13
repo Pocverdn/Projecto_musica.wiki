@@ -78,3 +78,12 @@ Santiago: He started with the Main page (Profile page) for the user; additionall
 Samuel: He began to think about how to do his RF (Delete Offers), but there is no code at the moment. The next week, he will start with the coding, and he didn't find any problems.
 
 Lorena: She has to wait for Santiago to start her RF, but at the moment she started the basic idea on another page. Next week, she will take a look at the complete project, looking for bugs and orthographical errors. She didn't find any problems.
+
+
+# Week 11 (12/04/2024)
+
+Santiago: He started to solve the issues in the delibery2 about the diagrams, separated them and adapted them to match each other. Additionally, additional he keeps doing the Profile page for the user and creating the models to users but at the moment there are not many tools there. Next week, he will solve all the problems in the delibery2 and start the delivery3. He didn't find any problems.
+
+Samuel: He started to solve the issues in the delibery2 about the diagrams with Santiago and Lorena, separated them and adapted them to match each other. The next week, he will finish the RF about deleting offers, and he didn't find any problems.
+
+Lorena: He started to solve the issues in the delibery2 about the diagrams with Santiago and Samuel, Next week, she will take a look at the complete project, looking for bugs and orthographical errors. She didn't find any problems.
