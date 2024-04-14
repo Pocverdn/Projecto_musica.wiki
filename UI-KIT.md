@@ -21,9 +21,9 @@ For our projects we decided to use the family of the typography Figtree with com
 
 We have two slogans, a short one for the logo and other larger that is official and will place in the home page of the project.
 
-This first one is **"Musica a un click"** and was chosen thanks to the simplicity and is a short enough to place it in the logo.
+This first one is **"Musica a un click."** and was chosen thanks to the simplicity and is a short enough to place it in the logo.
 
-The second one is **Crea tu banda, crea tu musica, crea tu camino.** We named the triple C.
+The second one is **"Crea tu banda, crea tu musica, crea tu camino."** We named the triple C.
 
 
 # Logo:
