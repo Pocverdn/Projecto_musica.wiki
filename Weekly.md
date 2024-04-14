@@ -86,4 +86,4 @@ Santiago: He started to solve the issues in the delibery2 about the diagrams, se
 
 Samuel: He started to solve the issues in the delibery2 about the diagrams with Santiago and Lorena, separated them and adapted them to match each other. The next week, he will finish the RF about deleting offers, and he didn't find any problems.
 
-Lorena: She started to solve the issues in the delibery2 about the diagrams with Santiago and Samuel, and she finished the function of send a video (trailer) now Santiago have to finish his RF to put it there, Next week, he will solve all the problems in the delibery2 and start the delivery3. She didn't find any problems.
+Lorena: She started to solve the issues in the delibery2 about the diagrams with Santiago and Samuel, and she finished the function of sending a video (trailer). Now Santiago has to finish his RF to put it there. Next week, he will solve all the problems in the delibery2 and start the delivery3. She didn't find any problems.
