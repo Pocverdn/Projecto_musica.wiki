@@ -44,3 +44,18 @@ We didn't make changes in this model (At the moment)
 
 # 2. Corporate Image
 
+## Color palette:
+
+For our project, keeping in mind that it is targeting to a wide audience, we have decided to use five different colors, which are:
+
+Yellow: A color that represents confidence and energetic vibes. Yellow will show our users that this site is for people with self-confidence, who are ready to start a new project with them.
+
+Black: the color of our background. We use it due to it being easy on the eye, but also due to the feeling of power and seriousness it conveys. Additionally, black and yellow look good together.
+
+Pink: used due to the feeling of hope and tranquility that it conveys. This color will show our users that this is a place to meet new people without the fear to be judged.
+
+White: A color which contrast black, which we will use for our text. We also chose it to give the page a simplistic aesthetic.
+
+Orange: A color that's similar enough to yellow to maintain the identity of the page, while being different enough to bring variety to the page. As it is meant to be an alternative to the yellow, it serves a similar purpose to it.
+
+![image](https://github.com/Pocverdn/Projecto_musica/assets/111385452/efa60499-1d87-455d-89c2-20c5d00b500e)
