@@ -59,3 +59,25 @@ White: A color which contrast black, which we will use for our text. We also cho
 Orange: A color that's similar enough to yellow to maintain the identity of the page, while being different enough to bring variety to the page. As it is meant to be an alternative to the yellow, it serves a similar purpose to it.
 
 ![image](https://github.com/Pocverdn/Projecto_musica/assets/111385452/efa60499-1d87-455d-89c2-20c5d00b500e)
+
+## Letters
+
+We will use the font "Figtree". This is a simple and friendly font, which lacks sharp edges, bringing a sense of friendliness to text written on it. Despite this, it is still simple enough to still bring a sense of seriousness to the page, as it isn't too friendly. This is perfect for our goals as we are aiming to look professional without scaring potential users.
+
+![image](https://github.com/Pocverdn/Projecto_musica/assets/111385452/b40f5991-51c3-4640-8c3c-3541f45b80e6)
+
+
+## Slogan:
+
+We have 2 slogans. One is shorter to use it on the logo, and the other one is longer and will be on the home screen.
+The short one is "Musica a un click.". It represents how we plan to give a simple to understand and easy to use service. 
+The longer slogan is "Crea tu banda, crea tu musica, crea tu camino.", which is a longer slogan that more clearly shows the purpose of our website in a straight forward manner.
+
+![image](https://github.com/Pocverdn/Projecto_musica/assets/111385452/333b4ac0-e78b-429b-963a-83f1ee6b08f1)
+
+## Logo
+
+Our Logo shows a globe surrounded by our name. This symbolizes how our service will connect people across the world, helping them find exactly who they need to follow their dreams and carrier. We can also see stars in the sky, showing how with the mix of hard work and help from our service you can reach as high as the stars.
+
+![image](https://github.com/Pocverdn/Projecto_musica/assets/111385452/cd10ac37-072d-4d4d-927f-1b5a42b3019f)
+
