@@ -5,7 +5,7 @@ Pink: used due to the feeling of hope and tranquility that it conveys. This colo
 White: A color which constrats black which we will use for our text. We also chose it to guve the page a simplistic aesthetic.
 Orange: A color taht's similar enough to yellow to mantain the identity of the page, while being different enough to bring variaty to the page. As it is meant to be  an alternative to the yellow, it serves a similar purpose to it.
 
-# font
+# Font
 We will use the font "Figtree".
 This is a simple and friendly font, which lacks sharp edges bringing a sense of friendlyness to text written on it. Despite this, it is still simple enough to still bring a sense of seriousness to the page as it isn't too friendly. This is perfect for our goals as we are aimming to look profesional without scaring potential users.
 
