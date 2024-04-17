@@ -81,3 +81,8 @@ Our Logo shows a globe surrounded by our name. This symbolizes how our service w
 
 ![image](https://github.com/Pocverdn/Projecto_musica/assets/111385452/cd10ac37-072d-4d4d-927f-1b5a42b3019f)
 
+## UI KIT
+
+![BANDMATE UI KIT (1)](https://github.com/Pocverdn/Projecto_musica/assets/111385452/f509d1c3-d6e0-4c3f-bd76-ac7a15451071)
+
+
