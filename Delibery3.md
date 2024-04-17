@@ -41,3 +41,6 @@ We add an action to send personal invitation to user in order to the owners of a
 
 We didn't make changes in this model (At the moment)
 
+
+# 2. Corporate Image
+
