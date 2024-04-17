@@ -1,32 +1,26 @@
 # Color palette
-For our project, keeping in mind that it is addressed to a wide amount of people, we decided to work with five different colors, which are:
+Black: the color of our background. We use it due to  it being easy on the eye, but also due to the feeling of power and seriousness it conveys. Additionaly,  black and yellow look good together.
 
-Yellow: A color that represents confidence and energetic vibes, yellow will show to our users that this site is for people with self-confidence who are ready to start a new project with them.
+Pink: used due to the feeling of hope and tranquility that it conveys. This color will show our users that this is a place to meet new people without the fear to be judged.
+White: A color which constrats black which we will use for our text. We also chose it to guve the page a simplistic aesthetic.
+Orange: A color taht's similar enough to yellow to mantain the identity of the page, while being different enough to bring variaty to the page. As it is meant to be  an alternative to the yellow, it serves a similar purpose to it.
 
-Black: A color that is our background due to the visual commodity that it brings to the users, but also due to the feeling of power and seriousness that it gives to the people. In addition, in additions, the black and yellow are good together.
-
-Pink: addressed to the naive people who at the hour to play feel hopeful and tranquil, this color will show to our users that this is a place to meet new people without fear to be judged.
-
-White: A color that, due to its contrast with black, was very useful at the time to place some letters on the pages, but was chosen because of the feeling of simplicity and fresh that it provides.
-
-Orange: A color that is useful to bring variety and don't suture the yellow; its meaning is similar to the yellow's one; it brings confidence and happiness.
-
-# fount (letters)
-
-For our projects we decided to use the family of the typography Figtree with come parties like bold, semibold and regular. This due to the feeling of simplicity and seriousness that provide.
+# font
+We will use the font "Figtree".
+This is a simple and friendly font, which lacks sharp edges bringing a sense of friendlyness to text written on it. Despite this, it is still simple enough to still bring a sense of seriousness to the page as it isn't too friendly. This is perfect for our goals as we are aimming to look profesional without scaring potential users.
 
 ![image](https://github.com/Pocverdn/Projecto_musica/assets/111385452/b93d0f46-2172-4474-8bec-5cf0c3e1bcc9)
 
 # Slogan: 
 
-We have two slogans, a short one for the logo and other larger that is official and will place in the home page of the project.
-
-This first one is **"Musica a un click."** and was chosen thanks to the simplicity and is a short enough to place it in the logo.
-
-The second one is **"Crea tu banda, crea tu musica, crea tu camino."** We named the triple C.
+We have 2 slogans. One is shorter to use it on the logo, and the other oen is longer and will be on the home screen.
+The short one is "Musica a un click.". It represent how we plan to give a simple to udnerstand and easy to use service. 
+The longer slogan is "Crea tu banda, crea tu musica, crea tu camino.", which is a longer slogan that more clearly shows the purpose of our website in a straight forward manner.
 
 
 # Logo:
+
+Our Logo shows a globe surrounded by our name. This symbolises how our service will connect people across the world, helping them find exactly who they need to follow their dreams and carrier. We can also see stars in the sky showing how with the mix of hard work and help from our service you can reach as high as the stars.
 
 https://github.com/Pocverdn/Projecto_musica/assets/111385452/e2629cd4-07a8-4103-a6cc-0ea311e1f19a
 
