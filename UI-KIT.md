@@ -20,7 +20,7 @@ The longer slogan is "Crea tu banda, crea tu musica, crea tu camino.", which is 
 
 # Logo:
 
-Our Logo shows a globe surrounded by our name. This symbolises how our service will connect people across the world, helping them find exactly who they need to follow their dreams and carrier. We can also see stars in the sky showing how with the mix of hard work and help from our service you can reach as high as the stars.
+Our Logo shows a globe surrounded by our name. This symbolizes how our service will connect people across the world, helping them find exactly who they need to follow their dreams and carrier. We can also see stars in the sky, showing how with the mix of hard work and help from our service you can reach as high as the stars.
 
 https://github.com/Pocverdn/Projecto_musica/assets/111385452/e2629cd4-07a8-4103-a6cc-0ea311e1f19a
 
