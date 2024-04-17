@@ -1,11 +1,11 @@
-# Color palette
+# Color palette:
 Black: the color of our background. We use it due to  it being easy on the eye, but also due to the feeling of power and seriousness it conveys. Additionaly,  black and yellow look good together.
 
 Pink: used due to the feeling of hope and tranquility that it conveys. This color will show our users that this is a place to meet new people without the fear to be judged.
 White: A color which constrats black which we will use for our text. We also chose it to guve the page a simplistic aesthetic.
 Orange: A color taht's similar enough to yellow to mantain the identity of the page, while being different enough to bring variaty to the page. As it is meant to be  an alternative to the yellow, it serves a similar purpose to it.
 
-# Font
+# Font:
 We will use the font "Figtree".
 This is a simple and friendly font, which lacks sharp edges bringing a sense of friendlyness to text written on it. Despite this, it is still simple enough to still bring a sense of seriousness to the page as it isn't too friendly. This is perfect for our goals as we are aimming to look profesional without scaring potential users.
 
@@ -25,7 +25,7 @@ Our Logo shows a globe surrounded by our name. This symbolises how our service w
 https://github.com/Pocverdn/Projecto_musica/assets/111385452/e2629cd4-07a8-4103-a6cc-0ea311e1f19a
 
 
-# UI
+# UI:
 ![BANDMATE UI KIT (1)](https://github.com/Pocverdn/Projecto_musica/assets/111385452/f509d1c3-d6e0-4c3f-bd76-ac7a15451071)
 
 
