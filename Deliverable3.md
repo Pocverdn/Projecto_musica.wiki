@@ -4,7 +4,7 @@ In general, we divided all the diagrams in pages in order to be more organized.
 
 ## Deployment Diagram
 
-![image](https://github.com/Pocverdn/Projecto_musica/assets/111385452/e49a2ad3-aba4-4402-9ef2-bbbb3d3b9c8e)
+![image](https://github.com/Pocverdn/Projecto_musica/assets/111385452/56428497-2431-4286-8301-159016bd1b40)
 
 In the first place, we add one new entity in the bandmate zone, which is:
 
