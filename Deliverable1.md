@@ -103,6 +103,8 @@ In this moment we don't have any plans to implement new inputs or outputs, but w
 
 * The system shall provide the users with the ability to create their main webpage.
 
+* The system shall provide the users with the ability to see and analyze a map showing, in circles, how many bands of a specific genre are in the cities of their main webpage.
+
 * The system should provide the users with the ability to upload videos to their main webpage.
 
 * The system could be able to recommend an user profiles, projects, or events that have similar tags to theirs.
