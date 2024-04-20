@@ -82,8 +82,17 @@ Lorena: She has to wait for Santiago to start her RF, but at the moment she star
 
 # Week 11 (12/04/2024)
 
-Santiago: He started to solve issues with the diagrams of the second deliverable. He also worked on the profile page amd created the user model. Mext week he will  solve the remaining problems with second deriberable and he will start working om the third one.
+Santiago: He started to solve the issues in the delibery2 about the diagrams, separated them and adapted them to match each other. Additionally, additional he keeps doing the Profile page for the user and creating the models to users but at the moment there are not many tools there. Next week, he will solve all the problems in the delibery2 and start the delivery3. He didn't find any problems.
 
-Samuel: He solved issues with the diagrams. Next week he will work on adding the funtionality to delete offers.
+Samuel: He started to solve the issues in the delibery2 about the diagrams with Santiago and Lorena, separated them and adapted them to match each other. The next week, he will finish the RF about deleting offers, and he didn't find any problems.
 
-Lorena: She helped with issues with the second deriberable. She added the funtionality of sending video, but it hasn't been added yet. Next week she will finish solving issue swith the second deriberable.
+Lorena: She started to solve the issues in the delibery2 about the diagrams with Santiago and Samuel, and she finished the function of sending a video (trailer). Now Santiago has to finish his RF to put it there. Next week, he will solve all the problems in the delibery2 and start the delivery3. She didn't find any problems.
+
+
+# Week 12 (20/04/2024)
+
+Santiago: This week he finalized the corrections to the diagrams and ended the RF-17, where there is a map that is used to see how many bands are present in the cities; apart from this, he did a table where there is the same information but in a more clear perspective. In addition, he wrote the script for the video and created a starting version of the pitch that Lorena will present next week. In order to complete all the RF, Santiago will end the other RF for the next class. The only problem that he finds is that he can't send images to the front.
+
+Samuel: He did the second point of the delivery 3 where we have to put the UI info, like logo, slogans, fonts and colors, in addition he ended his RF where the projects can delete the offers that they previously created. In order to complete all the RF, Samuel will end the other RF for the next class. He didn't find any problems.
+
+Lorena: She Polish the pitch that Santiago created in order to present the next week, additional she helped Santiago to correct the diagrams. Obviously she finished her RF Where the users can create the musical projects. In order to complete all the RF, Lorena will end the other RF for the next class. The only problem that she finds is that he can't send images to the front.
