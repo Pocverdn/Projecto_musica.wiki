@@ -20,7 +20,7 @@ Finally, we add a new external entity who is NLTK an IA tools for nlp which will
 
 ## Component Diagram
 
-![image](https://github.com/Pocverdn/Projecto_musica/assets/111385452/0b5269de-e448-43f6-a3a7-ef90059c5206)
+![image](https://github.com/Pocverdn/Projecto_musica/assets/111385452/19f5801c-b687-4630-bcb1-f63f3b567c2f)
 
 We change the name of the Authentication and user entities to Login/Register and Main (User page) in order to match with the Deployment Diagram.
 
