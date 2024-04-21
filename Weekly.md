@@ -82,11 +82,11 @@ Lorena: She has to wait for Santiago to start her RF, but at the moment she star
 
 # Week 11 (12/04/2024)
 
-Santiago: He started to solve the issues in the delibery2 about the diagrams, separated them and adapted them to match each other. Additionally, additional he keeps doing the Profile page for the user and creating the models to users but at the moment there are not many tools there. Next week, he will solve all the problems in the delibery2 and start the delivery3. He didn't find any problems.
+Santiago: He started to solve the issues in Deliverable 2 about the diagrams, separated them and adapted them to match each other. Additionally,  he keeps doing the Profile page for the user and creating the models to users but at the moment there are not many tools there. Next week, he will solve all the problems in Deliverable 2 and start Deliverable 2. He didn't find any problems.
 
-Samuel: He started to solve the issues in the delibery2 about the diagrams with Santiago and Lorena, separated them and adapted them to match each other. The next week, he will finish the RF about deleting offers, and he didn't find any problems.
+Samuel: He started to solve the issues in the delibery2 about the diagrams with Santiago and Lorena, separated them and adapted them to match each other. Next week, he will finish the RF about deleting offers, and he didn't find any problems.
 
-Lorena: She started to solve the issues in the delibery2 about the diagrams with Santiago and Samuel, and she finished the function of sending a video (trailer). Now Santiago has to finish his RF to put it there. Next week, he will solve all the problems in the delibery2 and start the delivery3. She didn't find any problems.
+Lorena: She started to solve the issues in the delibery2 about the diagrams with Santiago and Samuel, and she finished the function of sending a video (trailer). Now Santiago has to finish his RF to put it there. Next week, he will solve all the problems in Deliverable 2 and start the Deliverable 3. She didn't find any problems.
 
 
 # Week 12 (20/04/2024)
