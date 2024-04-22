@@ -1,5 +1,7 @@
 # 1. Architecture & Data
 
+link: https://drive.google.com/file/d/1nUihAxxtYQ0Qf5SewCE8qw8xTmAvu2-8/view?usp=sharing
+
 In general, we divided all the diagrams in pages in order to be more organized.
 
 ## Deployment Diagram
