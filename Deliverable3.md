@@ -90,6 +90,11 @@ Our Logo shows a globe surrounded by our name. This symbolizes how our service w
 ![BANDMATE UI KIT (1)](https://github.com/Pocverdn/Projecto_musica/assets/111385452/f509d1c3-d6e0-4c3f-bd76-ac7a15451071)
 
 
+## Proof of the main page
+
+![image](https://github.com/Pocverdn/Projecto_musica/assets/111385452/83e93ce6-966d-43bb-acb2-064d2e884e12)
+
+
 # 3. Repository
 
 In the repository code.
