@@ -96,3 +96,12 @@ Santiago: This week he finished the corrections to the diagrams and finished the
 Samuel: He did the second point of the third deliverable where we have to put the UI info, such as the logo, the slogans, the fonts and the colors, in addition he ended his RF where the bands can delete their offers. In order to complete all the RF, Samuel will end the other RF before the next class. He didn't had any problems.
 
 Lorena: She Polished the pitch that Santiago created in order to present it the next week, additional she helped Santiago to correct the diagrams. Obviously she finished her RF Where the users can create their musical projects. In order to complete all the RF, Lorena will do the other RF before the next class. The only problem that she found is that she can't send images of the front.
+
+
+# Week 13 (3/05/2024)
+
+Santiago: This week he started the delivarable 4. He met with the other teammates and coordinated how they will work this delivarable, the next week, he will start linking the accounts with the musical projects (But first he needs to wait that Lorena end her requirements). He didn't find any problems.
+
+Samuel: This week he started the delivarable 4. He met with the other teammates and coordinated how they will work this delivarable, the next week, he will start the profile web page requirements (RF16). He didn't find any problems.
+
+Samuel: This week she started the delivarable 4. She met with the other teammates and coordinated how they will work this delivarable, the next week, she will start the login/register requirements (RF06, RF07, RF08). She didn't find any problems.
