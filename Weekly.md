@@ -108,8 +108,8 @@ Lorena: This week she started deliverable 4. She met with the other teammates an
 
 # Week 14 (10/05/2024)
 
-Santiago: This week he finished the deliverable 4 (his part). He met with the other teammates and the teacher in order to check what requirements they will present the next week and he start to linking the profile pages with the functions of the app, the next week, he will end linking the accounts with the functions and edit the video for the deliverable. He didn't find any problems.
+Santiago: This week he finished his part of the fourth deliverable. He met with the other teammates and the teacher in order to check what requirements they will present next week and he start linking the profile pages with the functions of the app. Next week, he will end linking the accounts with the functions and edit the video for the deliverable. He didn't had any problems.
 
-Samuel: This week he started the web page requirements (RF16). He met with the other teammates and the teacher in order to check what requirements they would present next week. He expects to finish RF16 this week, and for the next one, he will start the other profile web page requirements (RF11, RF18, RF10). He didn't find any problems.
+Samuel: This week he started the web page requirements (RF16). He met with the other teammates and the teacher in order to check what requirements they would present next week. He expects to finish RF16 this week, and for the next one, he will start the other profile web page requirements (RF11, RF18, RF10). He didn't had any problems.
 
-Lorena: This week she finished the login/register requirements. She met with the other teammates and the teacher in order to check what requirements they would present next week. The next week, the next week she will do her part of the deliverable 4. She didn't find any problems.
+Lorena: This week she finished the login/register requirements. She met with the other teammates and the teacher in order to check what requirements they would present next week. Next week, she will do her part of the fourth deliverable. She didn't had any problems.
