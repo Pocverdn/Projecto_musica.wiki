@@ -100,13 +100,13 @@ Lorena: She Polished the pitch that Santiago created in order to present it the 
 
 # Week 13 (3/05/2024)
 
-Santiago: This week he started deliverable 4. He met with the other teammates and coordinated how they would work on this deliverable. The next week, he will start linking the accounts with the musical projects. But first, he needs to wait that Lorena end her requirements. He didn't find any problems.
+Santiago: This week he started the fourth deliverable. He met with the other teammates and coordinated how they would work on this deliverable. The next week, he will start linking the accounts with the musical projects. But first, he needs to wait for Lorena to end her requirements. He didn't find any problems.
 
-Samuel: This week he started deliverable 4. He met with the other teammates and coordinated how they would work on this deliverable. The next week, he will start the profile web page requirements (RF16). He didn't find any problems.
+Samuel: This week he started the fourth deliverable. He met with the other teammates and coordinated how they would work on this deliverable. The next week, he will start working on the profile web page requirements (RF16). He didn't find any problems.
 
-Lorena: This week she started deliverable 4. She met with the other teammates and coordinated how they would work on this deliverable. The next week, she will start the login and registration requirements (RF06, RF07, and RF08). She didn't find any problems.
+Lorena: This week she started deliverable 4. She met with the other teammates and coordinated how they would work on this deliverable. The next week, she will start working on the login and registration requirements (RF06, RF07, and RF08). She didn't find any problems.
 
-Week 14 (10/05/2024)
+# Week 14 (10/05/2024)
 
 Santiago: This week he finished the deliverable 4 (his part). He met with the other teammates and the teacher in order to check what requirements they will present the next week and he start to linking the profile pages with the functions of the app, the next week, he will end linking the accounts with the functions and edit the video for the deliverable. He didn't find any problems.
 
