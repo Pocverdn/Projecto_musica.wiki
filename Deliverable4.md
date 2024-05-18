@@ -22,3 +22,10 @@
 | Rf02  | Music project search and filter  |yes|
 | Rf01  | Search by name  |yes|
 # 2 Infographic
+
+# 5 future work
+In a future we planb to add a recomendation system for the offers, that will allow project leaders to invite users directly.
+A way for the users to chat with each other. Be it through direct messages or through chats attached to the projects. We are even considering making group chats that won't required projects to funtion.
+We also plan to improve the project system by adding group roles for easier management and reducing the work load on group owners.
+This sytem could also be used for roles that don't have extra funtions asigned to them, but that convey information none the less, such as naming a project memeber as an "organiser" or making roles based on their position on the band.
+We are also considering expanding the information conveyed on the map. We are still unsure about the exact details of how we will do it, but we plan on making it avaible for the user to search for convinations of tags (for example for the mpa to show you the amount of male guitarrist with 5 years of expirience) in the map.
