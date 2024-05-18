@@ -21,3 +21,4 @@
 | Rf03  | Musician search and filter  |yes|
 | Rf02  | Music project search and filter  |yes|
 | Rf01  | Search by name  |yes|
+# 2 Infographic
