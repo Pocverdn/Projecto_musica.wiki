@@ -113,3 +113,12 @@ Santiago: This week he finished his part of the fourth deliverable. He met with 
 Samuel: This week he started the web page requirements (RF16). He met with the other teammates and the teacher in order to check what requirements they would present next week. He expects to finish RF16 this week, and for the next one, he will start the other profile web page requirements (RF11, RF18, RF10). He didn't had any problems.
 
 Lorena: This week she finished the login/register requirements. She met with the other teammates and the teacher in order to check what requirements they would present next week. Next week, she will do her part of the fourth deliverable. She didn't had any problems.
+
+
+# Week 15 (17/05/2024)
+
+Santiago: This week, he finished his part of the fourth deliverable. Additionally, he integrated the entire login and registration system with the rest of the web page to create a personalized experience for all users. He wrote the script for the video and edited it. He made some corrections to Samuel's RF and performed general corrections to the whole app. Finally, he dealt with the issue of deploying the web page on Google Cloud. He will practice the pitch next week. He didn't encounter any problems.
+
+Samuel: This week, he finished his RF (16) and polished his part of the fourth deliverable. Next week, he will deploy the web page in his Google Cloud account. He didn't encounter any problems.
+
+Lorena: This week, she finished her RF and polished her part of the fourth deliverable. Additionally, she helped Santiago with corrections to Samuel's RF and resolved some problems with the front end. Next week, she will deploy the web page in her Google Cloud account and continue looking for errors in the web page. She didn't encounter any problems.
