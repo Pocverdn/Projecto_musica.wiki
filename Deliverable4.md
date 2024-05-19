@@ -39,6 +39,19 @@ In the Component Diagram, we have the same situation. We keep everything, but we
 
 ![image](https://github.com/Pocverdn/Projecto_musica/assets/111385452/bf84137d-d6fa-498b-af69-adff507acf44)
 
+## Data Diagram
+
+In the Data diagram we decided to highlight in green the things that we won't implement, for example the message system. But additional to this, we add new variables in different entities, for example:
+
+### User:
+We add three new variables where the user has to enter their name, surname, and a band, which is a large text field containing the names of the bands the user plays in. With this, we know which bands to show in the group. Additionally, we delete the variable 'video' because it could represent a big data problem in the future.
+
+### Project: 
+Here we only add a new variable where the system enters the email of the owner project to the variable email.
+
+![image](https://github.com/Pocverdn/Projecto_musica/assets/111385452/d2c51553-4802-40f7-9b24-fee07a9f7b85)
+
+
 
 
 # 5 future work
