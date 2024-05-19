@@ -23,14 +23,18 @@
 | Rf01  | Search by name  |yes|
 # 2 Infographic
 
-#3 
+# 3 System design
 
+https://drive.google.com/file/d/1nUihAxxtYQ0Qf5SewCE8qw8xTmAvu2-8/view?usp=sharing
 
 ## Deployment Diagram
 
 In this case, we don't have to change anything, but we highlight in green the things that we won't implement in this iteration. However, if the project continues in the future, we could implement them.
 
 ![image](https://github.com/Pocverdn/Projecto_musica/assets/111385452/ceffd5d1-6b27-4616-9e35-3294078b6653)
+
+In the Component Diagram, we have the same situation. We keep everything, but we decided to highlight in green the things that we won't implement in this iteration. However, if the project continues in the future, we could implement them.
+
 
 
 # 5 future work
