@@ -1,7 +1,7 @@
 # 1 Project requirements
 | ID  | Requirements | Developed? |
 | ---------- | --------- | -- | 
-| Rf21  | Manage and moderate projects  |no|
+| Rf21  | Manage and moderate projects  |yes|
 | Rf20  | Create projects  |yes|
 | Rf19  |Recomend profiles |no|
 | Rf18  | upload video in profile page  |no|
