@@ -23,6 +23,16 @@
 | Rf01  | Search by name  |yes|
 # 2 Infographic
 
+#3 
+
+
+## Deployment Diagram
+
+In this case, we don't have to change anything, but we highlight in green the things that we won't implement in this iteration. However, if the project continues in the future, we could implement them.
+
+![image](https://github.com/Pocverdn/Projecto_musica/assets/111385452/ceffd5d1-6b27-4616-9e35-3294078b6653)
+
+
 # 5 future work
 In a future we planb to add a recomendation system for the offers, that will allow project leaders to invite users directly.
 A way for the users to chat with each other. Be it through direct messages or through chats attached to the projects. We are even considering making group chats that won't required projects to funtion.
