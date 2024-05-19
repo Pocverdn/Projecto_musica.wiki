@@ -69,3 +69,7 @@ We are also considering expanding the information conveyed on the map. We are st
 # 6. Repository
 
 In the repository code.
+
+# 7. Video
+
+https://youtu.be/-AjPXQzE5SE
