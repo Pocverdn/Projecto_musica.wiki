@@ -25,8 +25,7 @@
 
 # 2. Infographic
 
-![Infographic](https://github.com/Pocverdn/Projecto_musica/assets/111385452/5da0fe76-c07f-44a5-87cc-8ed31a65488e)
-
+![Infographic](https://github.com/Pocverdn/Projecto_musica/assets/111385452/cdedb5a3-17c5-40a4-b9d3-189aa8c06335)
 
 # 3. System design
 
