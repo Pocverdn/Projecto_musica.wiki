@@ -31,9 +31,13 @@ https://drive.google.com/file/d/1nUihAxxtYQ0Qf5SewCE8qw8xTmAvu2-8/view?usp=shari
 
 In this case, we don't have to change anything, but we highlight in green the things that we won't implement in this iteration. However, if the project continues in the future, we could implement them.
 
-![image](https://github.com/Pocverdn/Projecto_musica/assets/111385452/ceffd5d1-6b27-4616-9e35-3294078b6653)
+![image](https://github.com/Pocverdn/Projecto_musica/assets/111385452/7cc2b1cc-ff07-4074-8b10-9da529752285)
+
+## Component Diagram
 
 In the Component Diagram, we have the same situation. We keep everything, but we decided to highlight in green the things that we won't implement in this iteration. However, if the project continues in the future, we could implement them.
+
+![image](https://github.com/Pocverdn/Projecto_musica/assets/111385452/bf84137d-d6fa-498b-af69-adff507acf44)
 
 
 
