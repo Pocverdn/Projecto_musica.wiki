@@ -76,3 +76,6 @@ In the repository code.
 # 7. Video
 
 https://youtu.be/-AjPXQzE5SE
+
+
+Internal IP of the project: 10.128.0.2 (This is not the link)
